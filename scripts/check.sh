@@ -1,1 +1,1 @@
-echo "notes check ok"
+echo "notes check ok, v2"
